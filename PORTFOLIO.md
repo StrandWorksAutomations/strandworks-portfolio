@@ -1,5 +1,6 @@
 ---
 blessed: 2026-07-10
+amended: 2026-07-12
 owner: Jonathan Bouren
 locked: true
 projects:
@@ -7,8 +8,7 @@ projects:
   - tenetrix-insight (SmartBadge/BadgeMedia) — deployed phone app; multi-feature clinical tool
   - sw-billing-integrations (working title) — billing app
   - chekov (working title, "Check Off") — inventory management
-  - haptic-mirror — spatially-aware safety app, shared AR overlays; serves medical-sim direction
-  - medsim-game — digital human / digital physiology pillar (repo not yet on this machine)
+  - medical-simulation — ONE product, two modes; repos: haptic-mirror (team mode) + MedSim-Game (solo mode)
 ---
 
 # PORTFOLIO — Strandworks / Tenetrix
@@ -38,8 +38,7 @@ and emerging technology.
 | **3rdrider** | Smart-glasses copilot for patient interactions; feeds billing + inventory |
 | **SW Billing Integrations** (wt.) | Billing app; receives from Insight + 3rdrider |
 | **Chekov** ("Check Off", wt.) | Inventory management; receives from Insight + 3rdrider |
-| **haptic-mirror** | Spatially-aware safety app — shared AR overlay data between workers; also serves the medical-simulation direction |
-| **MedSim-Game** | Its own pillar: a digital human powered by digital physiology — living, feeling, interactive, unscripted patients, photorealistic down to anatomically correct internal structure. AR convergence pending Steam Frame glasses |
+| **Medical Simulation** (one product, two modes) | A digital human powered by digital physiology — living, feeling, interactive, unscripted patients, photorealistic down to anatomically correct internal structure. **Team mode** (haptic-mirror repo): a management dashboard builds scenarios in real environments through AR glasses — agency-run group training with certification credit. **Solo mode** (MedSim-Game repo): individual scenario study, gamified. Commercial ladder: free individual tier → paid modules → enterprise suite with licensure/cert credit. Codebases stay separate unless the owner approves consolidation via Intake |
 
 Every app is designed to operate independently. An app that cannot function
 without a sibling violates portfolio canon.
@@ -47,19 +46,22 @@ without a sibling violates portfolio canon.
 ## The shared brain (design principle, not a shared codebase)
 
 Two shared assets: the **digital physiology** and the **shared training data**.
-The flywheel: MedSim-Game's human-identical interactions train 3rdrider's
-treatment recognition; game users' choices, treatments, and documentation are
-charted, training the charting systems and growing the ML corpus. The game is
-the training-data engine for the clinical tools.
+The flywheel: every scenario run in the Medical Simulation product — solo or
+team mode — records human-identical patient/provider interactions and
+interventions that train 3rdrider's treatment recognition; users' choices,
+treatments, and documentation are charted, training the charting systems and
+growing the ML corpus. The simulation product is the training-data engine for
+the clinical tools.
 
 ## Cross-project gates
 
 | Gate | Condition | Status |
 |---|---|---|
 | Military application research branch | Owner token only, as technology/hardware mature | PARKED |
-| MedSim ⇄ AR convergence | Steam Frame glasses availability | WAITING |
+| Solo-mode AR (MedSim-Game on glasses) | Steam Frame glasses availability — team mode is already AR by design | WAITING |
+| Spatial-safety / scene-assist / combat-assist app | Owner token only; owner note (2026-07-12): warrants a closer look as development progresses | PARKED |
 | Liaison-dashboard genericization | Unified Solutions exit (2026-07): make data, dashboard, gathering mechanism, and criteria completely agnostic; reusable for future projects/jobs; no Unified assumptions remain | RECORDED WORK |
-| haptic-mirror thaw triggers | Its old "Unified Liaison + Schedule A" trigger is DEAD (Unified exit); triggers must be restated by the owner at haptic-mirror's own vision bless | PENDING RESTATEMENT |
+| haptic-mirror thaw triggers | Old "Unified Liaison + Schedule A" trigger DEAD; identity restated at vision bless 2026-07-12 (team mode of Medical Simulation); spatial-safety PARKED above | RESOLVED 2026-07-12 |
 
 ## IP boundary
 
@@ -82,3 +84,4 @@ BLESSED token after an implications read-back.
 | Date | Event | Read-back acknowledged |
 |---|---|---|
 | 2026-07-10 | Initial bless (dictated live; fragments reassembled after input-loss incident) | yes — BLESSED |
+| 2026-07-12 | Amendment: haptic-mirror + MedSim-Game merged into ONE Medical Simulation pillar (team/solo modes); Conflict C3 resolved; thaw-trigger gate closed; spatial-safety app PARKED with review note; flywheel widened to both modes | yes — BLESSED |
