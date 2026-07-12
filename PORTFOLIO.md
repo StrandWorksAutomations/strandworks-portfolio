@@ -8,7 +8,7 @@ projects:
   - tenetrix-insight (SmartBadge/BadgeMedia) — deployed phone app; multi-feature clinical tool
   - sw-billing-integrations (working title) — billing app
   - chekov (working title, "Check Off") — inventory management
-  - medical-simulation — ONE product, two modes; repos: haptic-mirror (team mode) + MedSim-Game (solo mode)
+  - medical-simulation — ONE product, two modes; repos: haptic-mirror (field mode, real-environment AR) + MedSim-Game (Tenetrix Intervention — game mode, virtual world)
 ---
 
 # PORTFOLIO — Strandworks / Tenetrix
@@ -38,7 +38,7 @@ and emerging technology.
 | **3rdrider** | Smart-glasses copilot for patient interactions; feeds billing + inventory |
 | **SW Billing Integrations** (wt.) | Billing app; receives from Insight + 3rdrider |
 | **Chekov** ("Check Off", wt.) | Inventory management; receives from Insight + 3rdrider |
-| **Medical Simulation** (one product, two modes) | A digital human powered by digital physiology — living, feeling, interactive, unscripted patients, photorealistic down to anatomically correct internal structure. **Team mode** (haptic-mirror repo): a management dashboard builds scenarios in real environments through AR glasses — agency-run group training with certification credit. **Solo mode** (MedSim-Game repo): individual scenario study, gamified. Commercial ladder: free individual tier → paid modules → enterprise suite with licensure/cert credit. Codebases stay separate unless the owner approves consolidation via Intake |
+| **Medical Simulation** (one product, two modes; the line is the WORLD, not headcount) | A digital human powered by digital physiology — living, feeling, interactive, unscripted patients, photorealistic down to anatomically correct internal structure. **Field mode** (haptic-mirror repo): a management dashboard builds scenarios in the providers' real environment through AR glasses — agency-run group training with certification credit. **Game mode** (MedSim-Game repo; product name **Tenetrix Intervention**): RPG-style co-op medical game in a virtual world — character progression, CME at licensure level, enterprise clients insert their own facilities and protocols. Commercial ladder: free individual tier → paid modules → enterprise suite with licensure/cert credit. Codebases stay separate unless the owner approves consolidation via Intake |
 
 Every app is designed to operate independently. An app that cannot function
 without a sibling violates portfolio canon.
@@ -58,7 +58,7 @@ the clinical tools.
 | Gate | Condition | Status |
 |---|---|---|
 | Military application research branch | Owner token only, as technology/hardware mature | PARKED |
-| Solo-mode AR (MedSim-Game on glasses) | Steam Frame glasses availability — team mode is already AR by design | WAITING |
+| Game-mode AR (Tenetrix Intervention on glasses) | Steam Frame glasses availability — field mode is already AR by design | WAITING |
 | Spatial-safety / scene-assist / combat-assist app | Owner token only; owner note (2026-07-12): warrants a closer look as development progresses | PARKED |
 | Liaison-dashboard genericization | Unified Solutions exit (2026-07): make data, dashboard, gathering mechanism, and criteria completely agnostic; reusable for future projects/jobs; no Unified assumptions remain | RECORDED WORK |
 | haptic-mirror thaw triggers | Old "Unified Liaison + Schedule A" trigger DEAD; identity restated at vision bless 2026-07-12 (team mode of Medical Simulation); spatial-safety PARKED above | RESOLVED 2026-07-12 |
@@ -85,3 +85,4 @@ BLESSED token after an implications read-back.
 |---|---|---|
 | 2026-07-10 | Initial bless (dictated live; fragments reassembled after input-loss incident) | yes — BLESSED |
 | 2026-07-12 | Amendment: haptic-mirror + MedSim-Game merged into ONE Medical Simulation pillar (team/solo modes); Conflict C3 resolved; thaw-trigger gate closed; spatial-safety app PARKED with review note; flywheel widened to both modes | yes — BLESSED |
+| 2026-07-12 | Amendment 2: modes relabeled FIELD (real environment) / GAME (virtual world) — the line is the world, not headcount; game-mode product named **Tenetrix Intervention** (its VISION blessed same day); AR gate relabeled | yes — BLESSED |
