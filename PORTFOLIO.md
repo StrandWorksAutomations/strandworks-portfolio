@@ -53,6 +53,18 @@ treatments, and documentation are charted, training the charting systems and
 growing the ML corpus. The simulation product is the training-data engine for
 the clinical tools.
 
+## The Orchestration Fabric (operational brain)
+
+`strandworks-ops` runs the standing multi-agent Orchestration Fabric that
+builds and maintains every project in this portfolio (VISION blessed
+2026-07-12). The orchestrator is a **swappable role**, not a vendor — Fable 5
+fills it now; the company is never hard-coded to one LLM. Inside a project's
+blessed VISION+SPEC the fabric works autonomously (build → adversarial review →
+merge) under graduated owner oversight; a hard floor keeps over-ceiling spend,
+anything external/public, and all canon changes behind the owner's token. See
+`strandworks-ops/VISION.md`. Project VISIONs do not restate this; they inherit
+it.
+
 ## Cross-project gates
 
 | Gate | Condition | Status |
@@ -86,3 +98,4 @@ BLESSED token after an implications read-back.
 | 2026-07-10 | Initial bless (dictated live; fragments reassembled after input-loss incident) | yes — BLESSED |
 | 2026-07-12 | Amendment: haptic-mirror + MedSim-Game merged into ONE Medical Simulation pillar (team/solo modes); Conflict C3 resolved; thaw-trigger gate closed; spatial-safety app PARKED with review note; flywheel widened to both modes | yes — BLESSED |
 | 2026-07-12 | Amendment 2: modes relabeled FIELD (real environment) / GAME (virtual world) — the line is the world, not headcount; game-mode product named **Tenetrix Intervention** (its VISION blessed same day); AR gate relabeled | yes — BLESSED |
+| 2026-07-12 | Amendment 3: added the Orchestration Fabric (operational brain) — swappable-orchestrator (vendor failover), autonomy inside blessed scope under graduated oversight, hard floor on spend/external/canon; sits above project VISIONs in conflict order | yes — BLESSED |
